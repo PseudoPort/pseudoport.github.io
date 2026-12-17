@@ -43,9 +43,9 @@ the Indonesian version prevails.</p>
 <ul>
 <li>We have <strong>no</strong> accounts and no servers of our own for this game. We do not ask for your name, email,
 phone number or location.</li>
-<li>Your progress is saved on your phone only.</li>
-<li>The game uses two Google services: <strong>AdMob</strong> (ads) and <strong>Google Play Billing</strong> (purchases).
-These collect some data automatically, as described below.</li>
+<li>Your progress is saved on your phone. If you are signed in to Google Play Games, a copy is also kept in your Play Games account.</li>
+<li>The game uses three Google services: <strong>AdMob</strong> (ads), <strong>Google Play Games Services</strong> (sign-in and
+cloud save) and <strong>Google Play Billing</strong> (purchases). These collect some data automatically, as described below.</li>
 <li>The game has no chat, does not share your location, and shows no content made by other players.</li>
 </ul>
 
@@ -62,12 +62,13 @@ and in your hold, the Auto-Scrap setting, tutorial steps, bounties and daily rew
 first session, and spacing ads so they do not show too often</td></tr>
 <tr><td>Products you own, and the purchase codes (purchase tokens) Google Play gave for them</td>
 <td>Giving you what you bought, and never granting a purchase twice</td></tr>
+<tr><td>Whether cloud save is on, and a random code for this phone</td><td>Telling the saves of your phones apart (see 2.2)</td></tr>
 </table></div>
 <p>Your answer to the ad consent form is not in this save. Google's ads SDK keeps it on your phone, together with its own
 identifiers, cache and cookies.</p>
-<p>Android cloud backup is turned off for this game, so uninstalling it or clearing its data deletes your progress for good.
-Products bought with real money are restored by Google Play when you install the game again with the same Google account;
-gold and other progress are not.</p>
+<p>Android cloud backup is turned off for this game. Without a Play Games cloud save, uninstalling the game or clearing its
+data deletes your progress for good. Products bought with real money are always restored by Google Play when you install the
+game again with the same Google account.</p>
 
 <h2>2. Data processed by Google services</h2>
 <p>Data collected by the services below is subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
@@ -90,12 +91,34 @@ consent first, with Google's consent form (User Messaging Platform). You can cha
 <li>We request ads rated for all ages and block sensitive categories (including gambling, alcohol and dating).</li>
 </ul>
 
-<h3>2.2 Google Play Billing (in-app purchases)</h3>
+<h3>2.2 Google Play Games Services (sign-in and cloud save, optional)</h3>
+<p>When the game opens, Play Games tries to sign you in automatically. If it does:</p>
+<ul>
+<li>Google shares your Play Games player identity with the game: player name, player ID and profile picture. The game shows
+your player name in Settings. It does not use the player ID or the picture, and deletes the picture file right away.</li>
+<li>One save is kept as <em>Saved Games</em> in your Play Games account. It holds the game progress from section 1 (gold, XP,
+levels, gear, seas, daily rewards, bounties, tutorial steps and sound settings), the time you last played and the random
+code for the phone that uploaded it. Its description in Play Games shows your captain level and sea. Your player name,
+your purchases and purchase codes are not in it.</li>
+<li>The save is uploaded when you leave the game, after you beat a boss, after a purchase and every 5 minutes while you play.
+It is read when the game opens and when you return to it.</li>
+<li>If the save on your phone and the cloud save differ, the game asks which one to keep (<strong>Keep this phone</strong>
+or <strong>Use cloud save</strong>) and overwrites nothing until you choose. On a new phone, the cloud save is used straight away.</li>
+<li>Google's Play Games SDK also collects analytics and diagnostic data to keep its SDK stable.</li>
+</ul>
+<p>This data is stored by Google in your Play Games account, not on our servers. You can play without Play Games; your
+progress then stays on your phone only. <strong>Settings &gt; Delete cloud save</strong> in the game deletes the cloud copy
+and turns cloud save off on that phone (<strong>Turn on cloud save</strong> turns it back on). Another phone signed in to the
+same account can upload its copy again, so delete it there too. You can also delete this game's data or your whole profile
+in your Play Games profile or Google Account settings.</p>
+
+<h3>2.3 Google Play Billing (in-app purchases)</h3>
 <p>All purchases are processed by Google Play. We <strong>never</strong> see or store your payment details. The game only
-receives purchase information from Google Play (which product and its status) to give and restore its contents.</p>
+receives purchase information from Google Play (which product and its status) to give and restore its contents. A cloud save
+never grants a product on its own: what you own is always checked with Google Play.</p>
 
 <h2>3. Analytics</h2>
-<p>The game uses no analytics SDK and sends no gameplay data to us. If we add one later, this policy will be
+<p>Apart from what Google's SDKs collect for themselves (section 2), the game uses no analytics SDK and sends no gameplay data to us. If we add one later, this policy will be
 updated before that version is released.</p>
 
 <h2>4. Android permissions</h2>
@@ -122,6 +145,7 @@ under 13, and the game does not ask for any personal data directly.</p>
 the GDPR. Since we keep none of your data on our servers, your rights are fastest to exercise directly:</p>
 <ul>
 <li><strong>Data on your phone:</strong> Android Settings &gt; Apps &gt; Pirate Anime &gt; Storage &gt; Clear data, or uninstall the game.</li>
+<li><strong>Cloud save:</strong> Settings &gt; Delete cloud save in the game, or delete it in your Play Games profile.</li>
 <li><strong>Ad data:</strong> reset or delete the advertising ID, or change your choice with Privacy options in the game.</li>
 <li><strong>Data held by Google:</strong> through <a href="https://myaccount.google.com/">your Google Account</a>.</li>
 </ul>
@@ -150,9 +174,10 @@ dan apa pilihan Anda. Game ini dibuat dan diterbitkan oleh <strong>Rusty Rocket<
 <ul>
 <li>Kami <strong>tidak</strong> punya akun dan server sendiri untuk game ini. Kami tidak meminta nama, email,
 nomor telepon, atau lokasi Anda.</li>
-<li>Progres permainan hanya disimpan di HP Anda.</li>
-<li>Game ini memakai dua layanan Google: <strong>AdMob</strong> (iklan) dan <strong>Google Play Billing</strong> (pembelian).
-Layanan ini mengumpulkan sebagian data secara otomatis, seperti dijelaskan di bawah.</li>
+<li>Progres permainan disimpan di HP Anda. Kalau Anda masuk ke Google Play Games, salinannya juga disimpan di akun Play Games Anda.</li>
+<li>Game ini memakai tiga layanan Google: <strong>AdMob</strong> (iklan), <strong>Google Play Games Services</strong> (login dan
+simpanan cloud), dan <strong>Google Play Billing</strong> (pembelian). Layanan ini mengumpulkan sebagian data secara otomatis,
+seperti dijelaskan di bawah.</li>
 <li>Game tidak punya fitur obrolan, tidak membagikan lokasi, dan tidak menampilkan konten buatan pemain lain.</li>
 </ul>
 
@@ -169,12 +194,13 @@ perlengkapan di kapal dan di palka, setelan Auto-Scrap, langkah tutorial, bounty
 Anda, dan mengatur jarak iklan supaya tidak terlalu sering</td></tr>
 <tr><td>Produk yang Anda miliki, dan kode pembelian (purchase token) yang diberikan Google Play untuk produk itu</td>
 <td>Memberikan apa yang Anda beli, dan tidak pernah memberikannya dua kali</td></tr>
+<tr><td>Status simpanan cloud (nyala atau mati), dan kode acak untuk HP ini</td><td>Membedakan simpanan dari tiap HP Anda (lihat 2.2)</td></tr>
 </table></div>
 <p>Jawaban Anda di formulir persetujuan iklan tidak ada di simpanan ini. SDK iklan Google menyimpannya sendiri di HP Anda,
 bersama ID, cache, dan cookie miliknya.</p>
-<p>Backup cloud Android dimatikan untuk game ini, jadi uninstall game atau menghapus datanya akan menghapus progres Anda
-selamanya. Produk yang dibeli dengan uang sungguhan dipulihkan oleh Google Play saat Anda memasang game lagi dengan akun
-Google yang sama; gold dan progres lain tidak.</p>
+<p>Backup cloud Android dimatikan untuk game ini. Tanpa simpanan cloud Play Games, uninstall game atau menghapus datanya akan
+menghapus progres Anda selamanya. Produk yang dibeli dengan uang sungguhan selalu dipulihkan oleh Google Play saat Anda memasang
+game lagi dengan akun Google yang sama.</p>
 
 <h2>2. Data yang diproses oleh layanan Google</h2>
 <p>Data yang dikumpulkan layanan berikut tunduk pada <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.
@@ -199,12 +225,34 @@ lewat formulir persetujuan Google (User Messaging Platform). Pilihan itu bisa di
 <li>Kami meminta iklan dengan rating untuk semua umur dan memblokir kategori sensitif (antara lain judi, alkohol, dan kencan).</li>
 </ul>
 
-<h3>2.2 Google Play Billing (pembelian dalam aplikasi)</h3>
+<h3>2.2 Google Play Games Services (login dan simpanan cloud, opsional)</h3>
+<p>Saat game dibuka, Play Games mencoba memasukkan Anda secara otomatis. Bila berhasil:</p>
+<ul>
+<li>Google membagikan identitas pemain Play Games Anda kepada game: nama pemain, ID pemain, dan foto profil. Game menampilkan
+nama pemain Anda di Settings. Game tidak memakai ID pemain maupun fotonya, dan file foto itu langsung dihapus.</li>
+<li>Satu simpanan disimpan sebagai <em>Saved Games</em> di akun Play Games Anda. Isinya progres permainan dari bagian 1 (gold,
+XP, level, perlengkapan, laut, hadiah harian, bounty, langkah tutorial, dan setelan suara), waktu terakhir Anda bermain, dan
+kode acak HP yang mengunggahnya. Keterangannya di Play Games menampilkan level kapten dan laut Anda. Nama pemain, pembelian,
+dan kode pembelian tidak ada di dalamnya.</li>
+<li>Simpanan diunggah saat Anda keluar dari game, setelah Anda mengalahkan bos, setelah pembelian, dan tiap 5 menit selama
+bermain. Simpanan dibaca saat game dibuka dan saat Anda kembali ke game.</li>
+<li>Kalau simpanan di HP dan simpanan cloud berbeda, game menanyakan mana yang dipakai (<strong>Keep this phone</strong> atau
+<strong>Use cloud save</strong>) dan tidak menimpa apa pun sebelum Anda memilih. Di HP baru, simpanan cloud langsung dipakai.</li>
+<li>SDK Play Games dari Google juga mengumpulkan data analitik dan diagnostik untuk menjaga kestabilan SDK-nya.</li>
+</ul>
+<p>Data ini disimpan oleh Google di akun Play Games Anda, bukan di server kami. Anda tetap bisa bermain tanpa Play Games;
+progres hanya tersimpan di HP. <strong>Settings &gt; Delete cloud save</strong> di dalam game menghapus salinan cloud dan
+mematikan simpanan cloud di HP itu (<strong>Turn on cloud save</strong> menyalakannya lagi). HP lain yang masuk dengan akun
+yang sama bisa mengunggah salinannya lagi, jadi hapus juga di sana. Anda juga dapat menghapus data game ini atau seluruh profil
+lewat profil Play Games atau setelan Akun Google Anda.</p>
+
+<h3>2.3 Google Play Billing (pembelian dalam aplikasi)</h3>
 <p>Semua pembelian diproses oleh Google Play. Kami <strong>tidak pernah</strong> melihat atau menyimpan data pembayaran
-Anda. Game hanya menerima informasi pembelian dari Google Play (produk apa dan statusnya) untuk memberikan dan memulihkan isinya.</p>
+Anda. Game hanya menerima informasi pembelian dari Google Play (produk apa dan statusnya) untuk memberikan dan memulihkan isinya.
+Simpanan cloud tidak pernah memberikan produk dengan sendirinya: produk yang Anda miliki selalu dicek ke Google Play.</p>
 
 <h2>3. Analitik</h2>
-<p>Game tidak memakai SDK analitik dan tidak mengirim data permainan ke kami. Jika nanti kami menambahkannya, kebijakan ini
+<p>Selain yang dikumpulkan SDK Google untuk keperluannya sendiri (bagian 2), game tidak memakai SDK analitik dan tidak mengirim data permainan ke kami. Jika nanti kami menambahkannya, kebijakan ini
 akan diperbarui sebelum versi tersebut dirilis.</p>
 
 <h2>4. Izin Android</h2>
@@ -231,6 +279,7 @@ pribadi anak di bawah 13 tahun, dan game tidak meminta data pribadi apa pun seca
 sesuai GDPR. Karena kami tidak menyimpan data Anda di server kami, hak Anda paling cepat dijalankan langsung:</p>
 <ul>
 <li><strong>Data di HP:</strong> Setelan Android &gt; Aplikasi &gt; Pirate Anime &gt; Penyimpanan &gt; Hapus data, atau uninstall game.</li>
+<li><strong>Simpanan cloud:</strong> Settings &gt; Delete cloud save di dalam game, atau hapus lewat profil Play Games Anda.</li>
 <li><strong>Data iklan:</strong> setel ulang atau hapus ID iklan, atau ubah pilihan Anda lewat Privacy options di dalam game.</li>
 <li><strong>Data yang disimpan Google:</strong> lewat <a href="https://myaccount.google.com/">Akun Google Anda</a>.</li>
 </ul>
