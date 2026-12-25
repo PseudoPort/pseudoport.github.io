@@ -83,7 +83,7 @@ function buatPoki(ambil, suara) {
 // Pemuat: gambar judul, program, dan paket garasi dulu (di bawah 5 MB), sisanya setelah tombol judul tampil. Baris muat dan tulisannya milik halaman judul game (JUDUL_JS).
 var Module = { noInitialRun: true, paket: [], canvas: document.getElementById('canvas') };
 (() => {
-  const el = i => document.getElementById(i), UKURAN = {"awal": {"game.wasm": 2044688, "garasi.pak": 2873873}}, dapat = {};
+  const el = i => document.getElementById(i), UKURAN = {"awal": {"game.wasm": 2717132, "garasi.pak": 2873873}}, dapat = {};
   const hitungMaju = () => { let a = 0, b = 0; for (const k in UKURAN.awal) { b += UKURAN.awal[k]; a += Math.min(dapat[k] || 0, UKURAN.awal[k]); } maju(.03 + .87 * (b ? a / b : 0)); };
   const alir = async (nama, hitung) => { for (let ke = 0; ; ke++) { try { const r = await fetch(nama); if (!r.ok) throw new Error(nama + ' ' + r.status); if (!r.body || !r.body.getReader) { const u = new Uint8Array(await r.arrayBuffer()); if (hitung) { dapat[nama] = u.length; hitungMaju(); } return u; }
     const p = [], b = r.body.getReader(); let n = 0; for (;;) { const { done, value } = await b.read(); if (done) break; p.push(value); n += value.length; if (hitung) { dapat[nama] = n; hitungMaju(); } } const u = new Uint8Array(n); let o = 0; for (const q of p) { u.set(q, o); o += q.length; } return u; } catch (e) { if (ke > 1) throw e; await new Promise(s => setTimeout(s, 700 * (ke + 1))); } } };
