@@ -38,10 +38,10 @@ html,body{margin:0;height:100%;overflow:hidden;background:#0d0a0b;color:#f3eceb;
 <div id="tanya" hidden><div role="dialog" aria-modal="true"><label for="tulis"></label><textarea id="tulis" rows="1" autocomplete="off" spellcheck="false"></textarea><p><button type="button"></button><button type="button"></button></p></div></div>
 <div id="foto" hidden><img alt="Bus photo"><p><button type="button"></button><button type="button"></button></p><small></small></div>
 <script>
-// Pengatur kejadian Poki. gameplayStart dan gameplayStop selalu bergantian, commercialBreak hanya tepat sebelum main dilanjutkan.
+// Pengatur kejadian Poki. gameplayStart dan gameplayStop selalu bergantian, commercialBreak hanya tepat sebelum main dilanjutkan sesudah jeda yang wajar (keadaan 0), tidak sesudah berhenti sebentar di tengah jalan (keadaan 2).
 // Game tetap jalan kalau SDK diblokir, gagal, atau lambat: yang belum terkirim dikirim begitu SDK siap.
 function buatPoki(ambil, suara) {
-  let siap = false, muat = false, mau = false, main = false, dikirim = false, pernah = false, iklan = false, jeda = false;
+  let siap = false, muat = false, mau = false, main = false, dikirim = false, pernah = false, iklan = false, jeda = false, wajar = true;
   const S = () => siap ? ambil() : null, kirim = n => { try { const s = S(); if (s) s[n](); } catch (e) {} };
   const samakan = () => { if (!siap) return; if (main !== dikirim) { dikirim = main; kirim(main ? 'gameplayStart' : 'gameplayStop'); } };
   const senyap = () => suara(iklan || jeda);
@@ -52,9 +52,9 @@ function buatPoki(ambil, suara) {
     },
     selesaiMuat() { if (muat) return; muat = true; kirim('gameLoadingFinished'); try { const s = S(); if (s && s.movePill) s.movePill(0, 0); } catch (e) {} },
     tiap(m) {
-      mau = !!m; if (iklan) return 1;
+      mau = m === 1; if (!m) wajar = true; if (iklan) return 1;
       if (mau && !main) {
-        const mulai = () => { main = true; samakan(); }; if (!pernah) { pernah = true; mulai(); return 0; }
+        const mulai = () => { main = true; samakan(); }; const perlu = pernah && wajar; pernah = true; wajar = false; if (!perlu) { mulai(); return 0; }
         iklan = true; senyap(); const usai = () => { if (!iklan) return; iklan = false; senyap(); if (mau) mulai(); }; let j = null; try { const s = S(); j = s && s.commercialBreak(() => {}); } catch (e) {}
         if (j && j.then) j.then(usai, usai); else usai();
       } else if (!mau && main) { main = false; samakan(); }
@@ -83,7 +83,7 @@ function buatPoki(ambil, suara) {
 // Pemuat: gambar judul, program, dan paket garasi dulu (di bawah 5 MB), sisanya setelah tombol judul tampil. Baris muat dan tulisannya milik halaman judul game (JUDUL_JS).
 var Module = { noInitialRun: true, paket: [], canvas: document.getElementById('canvas') };
 (() => {
-  const el = i => document.getElementById(i), UKURAN = {"awal": {"game.wasm": 2717132, "garasi.pak": 2873873}}, dapat = {};
+  const el = i => document.getElementById(i), UKURAN = {"awal": {"game.wasm": 3247428, "garasi.pak": 2873873}}, dapat = {};
   const hitungMaju = () => { let a = 0, b = 0; for (const k in UKURAN.awal) { b += UKURAN.awal[k]; a += Math.min(dapat[k] || 0, UKURAN.awal[k]); } maju(.03 + .87 * (b ? a / b : 0)); };
   const alir = async (nama, hitung) => { for (let ke = 0; ; ke++) { try { const r = await fetch(nama); if (!r.ok) throw new Error(nama + ' ' + r.status); if (!r.body || !r.body.getReader) { const u = new Uint8Array(await r.arrayBuffer()); if (hitung) { dapat[nama] = u.length; hitungMaju(); } return u; }
     const p = [], b = r.body.getReader(); let n = 0; for (;;) { const { done, value } = await b.read(); if (done) break; p.push(value); n += value.length; if (hitung) { dapat[nama] = n; hitungMaju(); } } const u = new Uint8Array(n); let o = 0; for (const q of p) { u.set(q, o); o += q.length; } return u; } catch (e) { if (ke > 1) throw e; await new Promise(s => setTimeout(s, 700 * (ke + 1))); } } };
