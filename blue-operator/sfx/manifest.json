@@ -1,0 +1,197 @@
+{
+ "shot_p9": [
+  "shot_p9.mp3"
+ ],
+ "shot_vex": [
+  "shot_vex.mp3"
+ ],
+ "shot_ar7": [
+  "shot_ar7.mp3"
+ ],
+ "dry": [
+  "dry.mp3"
+ ],
+ "rl_out": [
+  "rl_out.mp3"
+ ],
+ "rl_in": [
+  "rl_in.mp3"
+ ],
+ "rl_bolt": [
+  "rl_bolt.mp3"
+ ],
+ "rl_slide": [
+  "rl_slide.mp3"
+ ],
+ "swap": [
+  "swap.mp3"
+ ],
+ "knife_swish": [
+  "knife_swish.mp3"
+ ],
+ "knife_hit": [
+  "knife_hit.mp3"
+ ],
+ "frag_pin": [
+  "frag_pin.mp3"
+ ],
+ "boom": [
+  "boom.mp3"
+ ],
+ "hit_zed": [
+  "hit_zed.mp3"
+ ],
+ "hit_head": [
+  "hit_head.mp3"
+ ],
+ "hit_wall": [
+  "hit_wall.mp3"
+ ],
+ "ricochet": [
+  "ricochet.mp3"
+ ],
+ "zed_groan": [
+  "zed_groan_1.mp3",
+  "zed_groan_2.mp3",
+  "zed_groan_3.mp3"
+ ],
+ "zed_snarl": [
+  "zed_snarl.mp3"
+ ],
+ "zed_death": [
+  "zed_death.mp3"
+ ],
+ "horde": [
+  "horde.mp3"
+ ],
+ "step": [
+  "step_1.mp3",
+  "step_2.mp3"
+ ],
+ "land": [
+  "land.mp3"
+ ],
+ "hurt": [
+  "hurt.mp3"
+ ],
+ "heart": [
+  "heart.mp3"
+ ],
+ "alarm": [
+  "alarm.mp3"
+ ],
+ "radio": [
+  "radio.mp3"
+ ],
+ "streak_hit": [
+  "streak_hit.mp3"
+ ],
+ "ui_buy": [
+  "ui_buy.mp3"
+ ],
+ "wind": [
+  "wind.mp3"
+ ],
+ "brute_roar": [
+  "brute_roar.mp3"
+ ],
+ "slam": [
+  "slam.mp3"
+ ],
+ "exploder_fuse": [
+  "exploder_fuse.mp3"
+ ],
+ "exploder_burst": [
+  "exploder_burst.mp3"
+ ],
+ "boss_roar": [
+  "boss_roar.mp3"
+ ],
+ "heli_loop": [
+  "heli_loop.mp3"
+ ],
+ "shot_pump12": [
+  "shot_pump12.mp3"
+ ],
+ "shot_magnum": [
+  "shot_magnum.mp3"
+ ],
+ "spitter_spit": [
+  "spitter_spit.mp3"
+ ],
+ "tank_mortar": [
+  "tank_mortar.mp3"
+ ],
+ "acid_splash": [
+  "acid_splash.mp3"
+ ],
+ "screamer_scream": [
+  "screamer_scream.mp3"
+ ],
+ "tank_vent": [
+  "tank_vent.mp3"
+ ],
+ "bus_horn": [
+  "bus_horn.mp3"
+ ],
+ "shot_hornet": [
+  "shot_hornet.mp3"
+ ],
+ "shot_auto12": [
+  "shot_auto12.mp3"
+ ],
+ "shot_breaker": [
+  "shot_breaker.mp3"
+ ],
+ "shot_longbow": [
+  "shot_longbow.mp3"
+ ],
+ "shot_thunder": [
+  "shot_thunder.mp3"
+ ],
+ "shot_mauler": [
+  "shot_mauler.mp3"
+ ],
+ "shot_boomtube": [
+  "shot_boomtube.mp3"
+ ],
+ "rocket_boom": [
+  "rocket_boom.mp3"
+ ],
+ "machete_swish": [
+  "machete_swish.mp3"
+ ],
+ "hit_metal": [
+  "hit_metal.mp3"
+ ],
+ "hit_wood": [
+  "hit_wood.mp3"
+ ],
+ "hit_dirt": [
+  "hit_dirt.mp3"
+ ],
+ "hit_leaves": [
+  "hit_leaves.mp3"
+ ],
+ "leaper_screech": [
+  "leaper_screech.mp3"
+ ],
+ "leap_slam": [
+  "leap_slam.mp3"
+ ],
+ "leap_whoosh": [
+  "leap_whoosh.mp3"
+ ],
+ "hive_pulse": [
+  "hive_pulse.mp3"
+ ],
+ "hive_open": [
+  "hive_open.mp3"
+ ],
+ "hive_burst": [
+  "hive_burst.mp3"
+ ],
+ "hive_spore": [
+  "hive_spore.mp3"
+ ]
+}
